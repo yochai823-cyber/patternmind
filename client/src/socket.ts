@@ -1,7 +1,10 @@
 import { io, Socket } from 'socket.io-client';
 
-// Use explicit URL - Vite proxy should handle this, but if not, use direct connection
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:3001';
+// In production (Render), the server and client are served from the same origin.
+// If VITE_SOCKET_URL is not provided, default to current origin (not localhost).
+const SOCKET_URL =
+  import.meta.env.VITE_SOCKET_URL ||
+  (typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3001');
 
 let socket: Socket | null = null;
 
