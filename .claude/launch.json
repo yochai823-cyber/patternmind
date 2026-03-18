@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "PatternMind Server",
+      "runtimeExecutable": "C:/Program Files/nodejs/node.exe",
+      "runtimeArgs": [
+        "C:/Projects/GAME_AI/node_modules/ts-node-dev/lib/bin.js",
+        "--respawn",
+        "--transpile-only",
+        "src/index.ts"
+      ],
+      "port": 3001,
+      "cwd": "C:/Projects/GAME_AI/server"
+    },
+    {
+      "name": "PatternMind Client",
+      "runtimeExecutable": "C:/Program Files/nodejs/node.exe",
+      "runtimeArgs": [
+        "C:/Projects/GAME_AI/node_modules/vite/bin/vite.js"
+      ],
+      "port": 5173,
+      "cwd": "C:/Projects/GAME_AI/client"
+    }
+  ]
+}

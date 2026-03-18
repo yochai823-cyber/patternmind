@@ -1,0 +1,21 @@
+# Render.com – דיפלוי אוטומטי
+# מחברים את ה-repo ב-Render, בוחרים "New Web Service" ומחברים את ה-Git – Render יקרא את הקובץ הזה.
+
+services:
+  - type: web
+    name: patternmind
+    runtime: node
+    region: frankfurt
+
+    buildCommand: npm run build
+    startCommand: npm start
+
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PORT
+        generateValue: true
+      # הוסף ב-Dashboard של Render:
+      # CLIENT_URL = https://patternmind.onrender.com (או הכתובת שלך)
+      # OPENAI_API_KEY = sk-... (אופציונלי)
+      # SESSION_SECRET = מחרוזת אקראית ארוכה

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(1 ls node_modules/.bin/)",
+      "Bash(node ../node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(node ../node_modules/vite/bin/vite.js build)",
+      "Bash(npx tsc --noEmit)",
+      "Bash(npx vite build)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 38316 /F)",
+      "Bash(taskkill /PID 27012 /F)",
+      "Bash(cmd.exe /c \"taskkill /PID 38316 /F & taskkill /PID 27012 /F\")",
+      "Bash(cmd.exe /c \"taskkill /PID 38316 /F 2>&1 && taskkill /PID 27012 /F 2>&1\")",
+      "Bash(powershell -Command \"Stop-Process -Id 38316 -Force -ErrorAction SilentlyContinue; Stop-Process -Id 27012 -Force -ErrorAction SilentlyContinue; ''done''\")"
+    ]
+  }
+}
